@@ -1,9 +1,9 @@
 <h1 align="center">Hi 👋, I'm Kwok Zheng Feng</h1>
 <h3 align="center">Founder, AI & Full Stack Eng. Currently in the Bay Area.</h3>
 
-- 👯 I’m looking to collaborate on **AI & ML Projects**
+- I’m looking to collaborate on **AI, ML & RL Projects**
 
-- 📫 How to reach me **dijkstra@stanford.edu** / **kwok.zhengfeng@u.nus.edu**
+- How to reach me **dijkstra@stanford.edu** / **kwok.zhengfeng@u.nus.edu**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
