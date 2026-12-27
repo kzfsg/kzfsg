@@ -1,4 +1,4 @@
-<h1 align="center">Hey, I'm Zheng</h1>
+<h1 align="center">Hey! I'm Zheng</h1>
 <h3 align="center">Founder, AI & Full Stack Eng. Currently in the Bay Area.</h3>
 
 - I’m looking to collaborate on **AI, ML & RL Projects**
